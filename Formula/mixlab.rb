@@ -2,8 +2,8 @@ class Mixlab < Formula
   desc "ML architecture exploration tool — JSON configs, Go IR, Metal/CUDA"
   homepage "https://github.com/mrothroc/mixlab"
   url "https://github.com/mrothroc/mixlab.git",
-      tag:      "v0.135.0",
-      revision: "79ba4699c676fcfcf03bea306fc1a70ea38d408d"
+      tag:      "v0.136.0",
+      revision: "b9fea59db515f48a25cd17a2c8efe79cbb3be257"
   license "MIT"
   head "https://github.com/mrothroc/mixlab.git", branch: "main"
 
