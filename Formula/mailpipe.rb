@@ -1,8 +1,8 @@
 class Mailpipe < Formula
   desc "Reviewed Microsoft 365 mailbox processing for agents"
   homepage "https://github.com/mrothroc/mailpipe"
-  url "https://github.com/mrothroc/mailpipe/archive/refs/tags/v0.2.10.tar.gz"
-  sha256 "2e83d077abde5273d477d10a89236b6c5ae72b9e99647e93b2d89a43965ae892"
+  url "https://github.com/mrothroc/mailpipe/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "14a8ef6eefd4a58ee7b0e4c1ac5141248f44abdc86c72d203df4a9edce2fbbba"
   license "MIT"
 
   livecheck do
