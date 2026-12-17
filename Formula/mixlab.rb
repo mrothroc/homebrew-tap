@@ -13,9 +13,9 @@ class Mixlab < Formula
   end
 
   bottle do
-    root_url "https://github.com/mrothroc/homebrew-tap/releases/download/mixlab-0.136.1"
-    sha256 cellar: :any, arm64_tahoe:   "2ae3eabe27afd811e19ad343238624d4c64097f3e100638b35d8bf5a22e05c20"
-    sha256 cellar: :any, arm64_sequoia: "82561ef1b9db41745921b2265d1eb538b242c99f5cfff896d3982e80029006de"
+    root_url "https://github.com/mrothroc/homebrew-tap/releases/download/mixlab-0.137.0"
+    sha256 cellar: :any, arm64_tahoe:   "efd5e346b2d7391316245f3b8f18a1658d58e03335781d7428cf63e117034371"
+    sha256 cellar: :any, arm64_sequoia: "49ad655db46f23e20fb99e1cd1675b2e33dba296442a6b65bbee2a68aa22902c"
   end
 
   # Homebrew has no versioned mlx formula and depends_on takes no version
