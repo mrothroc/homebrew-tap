@@ -25,7 +25,7 @@ class Mixlab < Formula
   # packaging/mlx-tested-range.txt in the mixlab source; widen both together, only
   # after the -tags mlx suite passes on the new MLX.
   MLX_TESTED_MINIMUM = "0.32.0".freeze
-  MLX_TESTED_BELOW = "0.33.0".freeze
+  MLX_TESTED_BELOW = "0.34.0".freeze
 
   # Pouring a bottle skips install, so the range must also gate the bottle. With
   # an untested MLX this falls back to a source build, where install refuses it.
