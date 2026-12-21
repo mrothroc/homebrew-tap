@@ -1,6 +1,6 @@
 cask "mixlab-signed" do
-  version "0.138.1"
-  sha256 "959e90986144a94d01ca5fcf6b434fc474e279b9486a291de9a6ae531b3170ce"
+  version "0.139.0"
+  sha256 "2378dd6eedd493f97ba6f78a050d0e9dfc6f3457ccf096fbfb242212f13b3f6f"
 
   url "https://github.com/mrothroc/mixlab/releases/download/v#{version}/mixlab-v#{version}-macos-arm64.dmg"
   name "Mixlab"
